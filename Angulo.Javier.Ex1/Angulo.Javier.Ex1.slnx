@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="../../../../Downloads/Codigo_fuente_Angulo_Javier_Ex1/Angulo.Javier.Ex1/jaDatos/jaDatos.csproj" Id="a1000001-0000-4000-8000-000000000002" />
+  <Project Path="../../../../Downloads/Codigo_fuente_Angulo_Javier_Ex1/Angulo.Javier.Ex1/jaEntidades/jaEntidades.csproj" Id="a1000001-0000-4000-8000-000000000001" />
+  <Project Path="../../../../Downloads/Codigo_fuente_Angulo_Javier_Ex1/Angulo.Javier.Ex1/jaNegocio/jaNegocio.csproj" Id="a1000001-0000-4000-8000-000000000003" />
+  <Project Path="../../../../Downloads/Codigo_fuente_Angulo_Javier_Ex1/Angulo.Javier.Ex1/jaPresentacion/jaPresentacion.csproj" Id="a1000001-0000-4000-8000-000000000004" />
+  <Project Path="Angulo.Javier.Ex1/Angulo.Javier.Ex1.csproj" Id="bbd6136a-ca41-4003-ba43-67140a4814f4" />
+</Solution>

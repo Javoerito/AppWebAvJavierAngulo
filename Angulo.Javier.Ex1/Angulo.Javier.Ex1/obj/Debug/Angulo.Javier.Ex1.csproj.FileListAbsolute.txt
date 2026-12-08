@@ -1,0 +1,2 @@
+C:\Users\jaang\Desktop\8vo semestre\AppWebAvJavierAngulo\Angulo.Javier.Ex1\Angulo.Javier.Ex1\obj\Debug\Angulo.Javier.Ex1.csproj.AssemblyReference.cache
+C:\Users\jaang\Desktop\8vo semestre\AppWebAvJavierAngulo\Angulo.Javier.Ex1\Angulo.Javier.Ex1\obj\Debug\Angulo.Javier.Ex1.csproj.CoreCompileInputs.cache
