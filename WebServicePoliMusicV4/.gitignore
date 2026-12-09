@@ -1,0 +1,8 @@
+﻿# Carpetas de compilación
+bin/
+obj/
+
+# Archivos multimedia y recursos de usuario
+SongFiles/
+PlaylistImages/
+UserImages/
