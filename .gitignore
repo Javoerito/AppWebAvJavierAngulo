@@ -23,3 +23,20 @@ serviceAccountKey.json
 /.vs
 */obj/Release
 *.pem
+# Carpetas de compilación
+bin/
+obj/
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Resultados de pruebas y paquetes
+TestResults/
+*.nupkg
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db

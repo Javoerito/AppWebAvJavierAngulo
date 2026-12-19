@@ -1,0 +1,32 @@
+@MicroserviceSongV5_HostAddress = http://localhost:5175
+
+### READ - todas las canciones
+GET {{MicroserviceSongV5_HostAddress}}/api/songs
+Accept: application/json
+
+### READ - una canción
+GET {{MicroserviceSongV5_HostAddress}}/api/songs/1
+Accept: application/json
+
+### CREATE
+POST {{MicroserviceSongV5_HostAddress}}/api/songs
+Content-Type: application/json
+
+{
+  "songName": "Nueva canción",
+  "songPath": "songs/nueva.mp3",
+  "plays": 0
+}
+
+### UPDATE
+PUT {{MicroserviceSongV5_HostAddress}}/api/songs/1
+Content-Type: application/json
+
+{
+  "songName": "Adventure (editada)",
+  "songPath": "songs/bensound-adventure.mp3",
+  "plays": 10
+}
+
+### DELETE
+DELETE {{MicroserviceSongV5_HostAddress}}/api/songs/1
